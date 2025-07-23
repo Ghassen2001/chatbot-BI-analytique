@@ -1,0 +1,147 @@
+﻿Annee;Code_Personne;Formation;Code_Formation;Code_Type_Formation;Nb_Jour;Budget;Date_Formation;BU;Satisfaction
+2019;EMP 1;Biztalk;Biz;Lin;4,5;19553,4;2019-03-09;DIG;Oui
+2019;EMP 1;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Non
+2019;EMP 1;Manager avec la PNL;ManPNL;SSK;2;400;2019-03-25;DIG;Oui
+2019;EMP 1;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DIG;Oui
+2019;EMP 2;Biztalk;Biz;Lin;4,5;19553,4;2019-03-09;DIG;Oui
+2019;EMP 3;Biztalk;Biz;Lin;4,5;19553,4;2019-03-09;DIG;Oui
+2019;EMP 3;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Oui
+2019;EMP 3;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DIG;Oui
+2019;EMP 4;Biztalk;Biz;Lin;4,5;19553,4;2019-03-09;DIG;Oui
+2019;EMP 4;Coaching Personnel et Professionnel;CPPro;SSK;1;1751,796;2019-01-06;DIG;Oui
+2019;EMP 5;Biztalk;Biz;Lin;4,5;19553,4;2019-03-09;DIG;Oui
+2019;EMP 5;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Oui
+2019;EMP 6;Biztalk;Biz;Lin;4,5;19553,4;2019-03-09;DIG;Oui
+2019;EMP 7;Biztalk;Biz;Lin;4,5;19553,4;2019-03-09;DIG;Oui
+2019;EMP 8;Biztalk;Biz;Lin;4,5;19553,4;2019-03-09;DIG;Oui
+2019;EMP 8;Manager avec la PNL;ManPNL;SSK;2;400;2019-03-25;DIG;Oui
+2019;EMP 9;Biztalk;Biz;Lin;4,5;19553,4;2019-03-09;DIG;Oui
+2019;EMP 10;Biztalk;Biz;Lin;4,5;19553,4;2019-03-09;DIG;Oui
+2019;EMP 11;Fiche projet;FichP;Lin;6;8750;2019-04-20;DIG;Non
+2019;EMP 11;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DIG;Non
+2019;EMP 14;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DM;Oui
+2019;EMP 16;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Oui
+2019;EMP 16;Manager avec la PNL;ManPNL;SSK;2;400;2019-03-25;DIG;Oui
+2019;EMP 18;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Oui
+2019;EMP 19;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DM;Oui
+2019;EMP 19;Manager avec la PNL;ManPNL;SSK;2;400;2019-03-25;DM;Oui
+2019;EMP 20;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DM;Oui
+2019;EMP 21;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Oui
+2019;EMP 22;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DM;Oui
+2019;EMP 25;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Oui
+2019;EMP 27;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DM;Non
+2019;EMP 27;Coaching Personnel et Professionnel;CPPro;SSK;1;1751,796;2019-01-06;DM;Non
+2019;EMP 27;Manager avec la PNL;ManPNL;SSK;2;400;2019-03-25;DM;Non
+2019;EMP 27;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DM;Oui
+2019;EMP 28;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DM;Oui
+2019;EMP 29;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DM;Oui
+2019;EMP 30;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DM;Oui
+2019;EMP 34;Coaching Personnel et Professionnel;CPPro;SSK;1;1751,796;2019-01-06;DIG;Oui
+2019;EMP 34;Manager avec la PNL;ManPNL;SSK;2;400;2019-03-25;DIG;Oui
+2019;EMP 45;Developpement Personnel;DevPers;SSK;2;1680;2019-06-24;DIG;Oui
+2019;EMP 62;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DM;Oui
+2019;EMP 63;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DM;Oui
+2019;EMP 64;Developpement Personnel;DevPers;SSK;2;1680;2019-06-24;DM;Oui
+2019;EMP 65;Developpement Personnel;DevPers;SSK;2;1680;2019-06-24;DM;Non
+2019;EMP 66;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DM;Non
+2019;EMP 70;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DM;Oui
+2019;EMP 76;Manager avec la PNL;ManPNL;SSK;2;3000;2019-03-25;DM;Oui
+2019;EMP 76;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DM;Oui
+2019;EMP 77;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DIG;Oui
+2019;EMP 79;Chef de projet 2;ChP2;OP;2;2000;2019-04-26;DM;Oui
+2019;EMP 83;Developpement Personnel;DevPers;SSK;2;1680;2019-06-24;DIG;Oui
+2019;EMP 84;Developpement Personnel;DevPers;SSK;2;1680;2019-06-24;DIG;Oui
+2019;EMP 85;Developpement Personnel;DevPers;SSK;2;1680;2019-06-24;DIG;Oui
+2019;EMP 66;Preparation certification PMP;PCPMP;OP;10;588,236;2019-12-16;DM;Oui
+2019;EMP 88;Preparation certification PMP;PCPMP;OP;10;588,236;2019-12-16;DM;Oui
+2019;EMP 66;Certification PMP;CPMP;OP;2;1747,5;2019-11-06;DM;Oui
+2019;EMP 88;Certification PMP;CPMP;OP;2;1747,5;2019-11-06;DM;Oui
+2019;EMP 1;Formation NINTEX;FNINTEX;Tech;1;0;2019-10-20;DIG;Oui
+2019;EMP 8;Formation NINTEX;FNINTEX;Tech;1;0;2019-10-20;DIG;Oui
+2019;EMP 91;Formation NINTEX;FNINTEX;Tech;1;0;2019-10-20;DIG;Non
+2019;EMP 10;Formation NINTEX;FNINTEX;Tech;1;0;2019-10-20;DIG;Oui
+2019;EMP 92;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Non
+2019;EMP 93;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Oui
+2019;EMP 94;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Oui
+2019;EMP 95;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DM;Oui
+2019;EMP 59;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DM;Oui
+2019;EMP 6;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Oui
+2019;EMP 1;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Non
+2019;EMP 98;Chef de projet 1;ChP1;OP;2;806,9;2019-02-28;DIG;Oui
+2019;EMP 99;Les bases de la communication efficace;BCommE;SSK;2;600;2019-10-10;DM;Oui
+2019;EMP 100;Les bases de la communication efficace;BCommE;SSK;2;600;2019-10-10;DM;Oui
+2019;EMP 101;Les bases de la communication efficace;BCommE;SSK;2;600;2019-10-10;DM;Oui
+2019;EMP 102;Les bases de la communication efficace;BCommE;SSK;2;600;2019-10-10;DM;Oui
+2019;EMP 103;Les bases de la communication efficace;BCommE;SSK;2;600;2019-10-10;DM;Oui
+2019;EMP 105;Les bases de la communication efficace;BCommE;SSK;2;600;2019-10-10;DIG;Oui
+2019;EMP 106;Les bases de la communication efficace;BCommE;SSK;2;600;2019-10-10;DIG;Oui
+2020;EMP 112;Performance RH-GIZ 1;PRHGIZ1;Inno;2;2200;2020-11-09;DM;Non
+2020;EMP 116;Performance RH-GIZ 1;PRHGIZ1;Inno;2;2200;2020-11-09;DIG;Oui
+2020;EMP 9;Les bases de la PNL;BPNL;SSK;2;901;2020-06-06;DIG;Oui
+2020;EMP 128;Les bases de la PNL;BPNL;SSK;2;901;2020-06-06;DIG;Oui
+2020;EMP 11;Les bases de la PNL;BPNL;SSK;2;901;2020-06-06;DIG;Oui
+2020;EMP 6;Les bases de la PNL;BPNL;SSK;2;901;2020-06-06;DIG;Oui
+2020;EMP 14;Certification IBM Cognos 10BI;CIBMC10BI;Tech;1;455;2020-03-17;DM;Oui
+2020;EMP 83;Community Manager;CommMan;OP;1;455;2020-03-13;DIG;Oui
+2020;EMP 76;Formation PMP;ForPMP;Lin;5;2647,488;2020-04-19;DM;Oui
+2020;EMP 79;Formation PMP;ForPMP;Lin;5;2647,488;2020-04-19;DM;Oui
+2020;EMP 95;Formation PMP;ForPMP;Lin;5;2647,488;2020-04-19;DM;Oui
+2020;EMP 30;Formation ITIL Foundation 3;FITILF3;Tech;3;800;2020-01-04;DM;Oui
+2020;EMP 136;Certification IBM Cognos 10BI;CIBMC10BI;Tech;1;455;2020-03-17;DM;Oui
+2020;EMP 100;Montee en competence Python;CPython;Tech;10;1425;2020-02-07;DM;Oui
+2020;EMP 140;Montee en competence Talend;CTalend;Inno;10;267,26;2020-03-08;DM;Oui
+2020;EMP 95;Formation CCE;FCCE;Tech;2;1350;2020-06-24;DM;Oui
+2020;EMP 66;Formation CCE;FCCE;Tech;2;1350;2020-06-24;DM;Oui
+2020;EMP 16;Formation CCE;FCCE;Tech;2;1350;2020-06-24;DIG;Oui
+2020;EMP 141;Formation CCE;FCCE;Tech;2;1350;2020-06-24;DIG;Oui
+2020;EMP 61;Formation CCE;FCCE;Tech;2;1350;2020-06-24;DM;Oui
+2020;EMP 27;Formation CCE;FCCE;Tech;2;1350;2020-06-24;DM;Oui
+2020;EMP 112;Formation CCE;FCCE;Tech;2;1350;2020-06-24;DM;Oui
+2020;EMP 76;Formation CCE;FCCE;Tech;2;1350;2020-06-24;DM;Oui
+2020;EMP 99;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DM;Non
+2020;EMP 61;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DM;Oui
+2020;EMP 108;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DM;Oui
+2020;EMP 103;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DM;Oui
+2020;EMP 101;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DM;Oui
+2020;EMP 92;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DIG;Oui
+2020;EMP 141;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DIG;Oui
+2020;EMP 148;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DIG;Oui
+2020;EMP 79;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DM;Oui
+2020;EMP 95;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DM;Oui
+2020;EMP 63;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DM;Oui
+2020;EMP 27;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DM;Oui
+2020;EMP 150;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DIG;Oui
+2020;EMP 151;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DIG;Oui
+2020;EMP 57;Initiation à la Data Science;InitDS;Tech;2;2200;2020-02-08;DM;Oui
+2020;EMP 16;Brainstorming gestion de carriere ;BGestC;OP;1;1110;2020-09-07;DIG;Non
+2020;EMP 16;Brainstorming fiche de poste;BFPos;OP;2;450;2020-11-22;DIG;Oui
+2021;STG 1;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;STG 2;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;STG 3;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;STG 5;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 13;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 14;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 15;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 16;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 17;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 18;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;STG 28;TTT;TTT;Inno;2;0;2021-03-03;DIG;Non
+2021;STG 29;TTT;TTT;Inno;2;0;2021-03-03;DIG;Non
+2021;STG 30;TTT;TTT;Inno;2;0;2021-03-03;DIG;Non
+2021;STG 31;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;STG 32;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;STG 33;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 30;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 31;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 32;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 34;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 35;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 36;TTT;TTT;Inno;2;0;2021-03-03;DIG;Oui
+2021;EMP 47;Prise de parole en public et story telling;PPPST;SSK;4;330;2021-02-23;DIG;Oui
+2021;EMP 48;Prise de parole en public et story telling;PPPST;SSK;4;330;2021-02-23;DM;Oui
+2021;EMP 51;Prise de parole en public et story telling;PPPST;SSK;4;330;2021-02-23;DIG;Non
+2021;EMP 75;Fiche Projet;FichP;Lin;6;8750;2019-04-20;DIG;Oui
+2021;EMP 84;Formation Informatica;FInfo;Tech;8;150;2021-02-08;DM;Non
+2021;EMP 85;Formation Informatica;FInfo;Tech;8;150;2021-02-08;DM;Oui
+2021;EMP 111;Formation Informatica;FInfo;Tech;8;150;2021-02-08;DM;Non
+2021;EMP 112;Formation Informatica;FInfo;Tech;8;150;2021-02-08;DM;Oui

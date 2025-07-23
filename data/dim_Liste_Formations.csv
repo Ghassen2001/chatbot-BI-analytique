@@ -1,0 +1,57 @@
+﻿Code_Formation;Libelle_Formation;Code_Type_Formation;Nb_Jour;Budget
+AGIZ;Atelier GIZ;OP;2;1410
+AnguJS2;Angular JS2;Tech;1;1050
+AProc;Atelier Process;SSK;3;1500
+ASWOT;Atelier SWOT;OP;2;718
+BCommE;Les bases de la communication efficace;SSK;2;600
+BFPos;Brainstorming fiche de poste;OP;2;450
+BGestC;Brainstorming gestion de carriere ;OP;1;1110
+Biz;Biztalk;Lin;4,5;19553,4
+BPNL;Les Bases de la PNL;SSK;2;812,5
+CAMSSQL2012;Certification Administoring MS SQL server 2012 databases;Tech;2;396,226
+ChP1;Chef de projet 1;OP;2;806,9
+ChP2;Chef de projet 2;OP;2;2000
+CIBC;Certification internationale en Business Coaching;SSK;18;455
+CIBMC10BI;Certification IBM Cognos 10BI;Tech;1;455
+CMSBI;Certification MS BI;Tech;2;2850,5
+CoachPro;Coaching Professionnel;SSK;1;1750
+CommMan;Community Manager;OP;1;455
+COSC;Certification Oracle Sales Cloud;Tech;2;0
+CPMP;Certification PMP;OP;2;1747,5
+CPPro;Coaching Personnel et Professionnel;SSK;1;1751,796
+CPython;Montee en competence Python;Tech;10;1425
+CTalend;Montee en competence Talend;Inno;10;267,26
+DevPers;Developpement Personnel;SSK;2;1680
+DigRH;Digitalisation RH;Inno;1;482,02
+FAScrum;Formation Agile Scrum;OP;2;1000
+FCCE;Formation CCE;Tech;2;1350
+FCRMDyn365;Formation CRM Dynamics 365;Tech;3;440
+FichP;Fiche projet;Lin;6;8750
+FInfo;Formation Informatica;Tech;8;150
+FITILF3;Formation ITIL Foundation 3;Tech;3;800
+FNINTEX;Formation NINTEX;Tech;1;0
+FOBIEE;Formation OBIEE;Lin;2;500
+"FOEloqua ";"Formation sur l'outil Eloqua ";Tech;1;900
+ForPMP;Formation PMP;Lin;5;2647,488
+ForR;Formation R;Tech;11;470
+FRTech;Formation en ligne Rightnow Tech;Tech;5;320
+"FSCloud ";"Formation en ligne Sales Cloud ";Tech;5;890
+FSSIS;Formation SSIS;Tech;3;140
+FSymfony;Formation Symfony;Tech;15;850
+InitDS;Initiation à la Data Science;Tech;2;2200
+JSE7Prog1;Java SE7 Programmer I;Tech;5;2195
+ManPNL;Manager avec la PNL;SSK;2;400
+MExcNP;Microsoft Excel Niveau de perfectionnement;Lin;1;190
+MKMan;Marketing Management;Tech;4;112,5
+PCOSC;Preparation à la certification Oracle Sales Cloud;Tech;7;280
+PCPMP;Preparation certification PMP;OP;10;588,236
+PPPST;Prise de parole en public et story telling;SSK;4;330
+PRHGIZ1;Performance RH-GIZ 1;Inno;2;2200
+"RAPGIZ ";"Revue action projet GIZ ";Tech;2;1300
+Recru;Recrutement;OP;3;7941,5
+SalFor;Salesforce;Tech;3;220
+Sec;Secourisme;Tech;1;250
+SPSV;Sales & Pre Sales Veripark;OP;3;280
+TTT;TTT;Inno;2;0
+WBD;Workshop Big Data;Tech;2;2590
+WLibEmo;workshop liberation emotionnelle;SSK;1;375

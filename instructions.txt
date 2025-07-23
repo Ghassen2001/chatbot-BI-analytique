@@ -1,0 +1,61 @@
+Questions Démographiques:
+"Montrez-moi la répartition des employés par sexe avec un graphique en secteurs"
+"Quel est l'âge moyen des employés par unité métier?"
+"Créez un histogramme de la distribution des salaires"
+"Comparez les niveaux d'études des employés avec un graphique en barres"
+"Montrez la répartition des employés par situation familiale"
+Analyses RH:
+"Quels sont les indicateurs de performance par agence?"  ****
+"Montrez-moi les taux de satisfaction des employés par BU"  ****
+"Créez un graphique des dates d'embauche par année"
+"Analysez les départs d'employés par type et raison"
+"Montrez la distribution des postes dans l'entreprise"
+🎓 Analyses des Formations
+Budget et Coûts:
+"Quel est le coût moyen des formations par type?"
+"Montrez le budget total des formations par année"
+"Créez un graphique en secteurs du budget par type de formation"    ******
+"Comparez les coûts de formation entre les agences"
+Participation et Performance: 
+"Combien de jours de formation par employé en moyenne?"  ***** 
+"Montrez les taux de satisfaction des formations par type" **** 
+"Créez un graphique des formations les plus populaires"
+"Analysez la participation aux formations par unité métier"
+📈 Analyses Temporelles
+Tendances:
+"Montrez l'évolution du nombre d'employés par année"
+"Créez un graphique linéaire des formations par mois"
+"Analysez les tendances de recrutement par trimestre"
+"Montrez l'évolution du budget formation sur les années"
+🔍 Analyses Croisées
+Corrélations:
+"Y a-t-il une corrélation entre salaire et formations suivies?"
+"Montrez la relation entre âge et type de formation"
+"Créez un nuage de points entre satisfaction et nombre de formations"
+"Analysez le lien entre performance et budget formation"
+Comparaisons Multi-dimensionnelles:
+"Comparez les formations par agence et par type"
+"Montrez les employés par BU et par niveau d'étude"
+"Créez un tableau croisé dynamique des formations par année et type"
+💡 Instructions Spécifiques de Visualisation
+Types de Graphiques:
+"Créez un graphique en barres empilées des employés par agence et sexe"
+"Montrez un graphique en aires des budgets cumulés par mois"
+"Générez un diagramme en boîte des salaires par BU"
+"Créez un graphique radar des compétences par formation"
+Formatage Avancé:
+"Montrez les top 10 formations les plus coûteuses avec un graphique horizontal"
+"Créez un graphique avec codes couleur par performance"
+"Générez un tableau de bord avec plusieurs métriques"
+"Montrez les données avec des pourcentages et totaux"
+🎯 Questions Métier Spécifiques
+Questions Stratégiques:
+"Quelles sont nos agences les plus rentables en termes de formation?"
+"Identifiez les opportunités d'optimisation du budget formation"
+"Analysez l'efficacité des investissements formation par BU"
+"Montrez les gaps de compétences par département"
+Questions Opérationnelles:
+"Planification: combien de formations prévoir pour le prochain trimestre?"
+"Quels employés n'ont pas eu de formation cette année?"
+"Montrez la charge de formation par formateur"
+"Analysez la capacité de formation par site"

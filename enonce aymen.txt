@@ -1,0 +1,20 @@
+Bonjour à toutes et à tous,
+Voici les informations importantes concernant le projet combinant Data Visualisation et Computer Vision.
+Structure du projet :
+🔹 Partie 1 – Data Visualisation
+Cette partie inclura les tâches demandées par M. Berrahal, à savoir :
+Phase ETL (extraction, transformation, chargement) des données
+Dashboarding interactif et clair (via Power BI, Tableau, Dash, etc.)
+🔹 Partie 2 – Generative AI & Computer Vision
+Vous devez intégrer une dimension d’intelligence artificielle générative à travers :
+Des chatbots analytiques capables de répondre à des requêtes textuelles en produisant automatiquement des visualisations ou des calculs adaptés
+Possibilité d’utiliser des interfaces vocales (Option)
+Détails pratiques :
+Date de validation (en ligne) : samedi 26 -> mardi 29 juillet 2025 (à confirmer dans un mail ultérieurement) 
+Livrables attendus :
+Un rapport décrivant la méthodologie, les choix techniques et les résultats
+Le code source complet et fonctionnel
+Une présentation synthétique à soutenir en ligne le jour même
+Date limite de dépôt : le jour de la présentation. Aucun retard ne sera accepté.
+Bon travail et bonne chance. 
+Cordialement, 
